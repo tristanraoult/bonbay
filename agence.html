@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Agence | Bonbay - Communication Digitale et Graphique</title>
+    <meta name="description" content="Découvrez l'Agence bordelaise Bonbay au travers des hommes et des femmes qui la composent, leur métier et leurs expertises complémentaires.">
+    <meta name="keywords" content="équipe agence web Bordeaux, collaborateurs Bonbay, agence communication Bastide, experts communication">
+    <link rel="canonical" href="https://www.bonbay.fr/agence/">
+    
+    <!-- Open Graph -->
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Notre Agence | Bonbay - Communication Digitale et Graphique">
+    <meta property="og:description" content="Découvrez l'Agence bordelaise Bonbay au travers des hommes et des femmes qui la composent.">
+    <meta property="og:url" content="https://www.bonbay.fr/agence/">
+    <meta property="og:site_name" content="Bonbay Agence de Communication">
+    <meta property="og:image" content="images/Bonbay-Agence-Equipe.jpg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Specific Styles for Agency Team Grid */
+        .team-section {
+            padding: 100px 8%;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .team-member-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.03);
+            transition: var(--transition-smooth);
+        }
+        
+        .team-member-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+            border-color: var(--color-accent);
+        }
+        
+        .team-member-img-box {
+            width: 100%;
+            aspect-ratio: 1;
+            overflow: hidden;
+            background-color: #f7f5f0;
+        }
+        
+        .team-member-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .team-member-card:hover .team-member-img {
+            transform: scale(1.06);
+        }
+        
+        .team-member-info {
+            padding: 30px;
+        }
+        
+        .team-member-info h3 {
+            font-size: 1.6rem;
+            margin-bottom: 5px;
+            color: var(--text-primary);
+        }
+        
+        .team-member-info .role {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--color-accent);
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .team-member-info p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        /* Secondary team rows */
+        .secondary-team-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+            max-width: 800px;
+        }
+        
+        .quote-block {
+            padding: 80px 8%;
+            background-color: #faf3ea;
+            border-left: 5px solid var(--color-accent);
+            margin: 60px 0;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .quote-text {
+            font-family: var(--font-heading);
+            font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+            line-height: 1.3;
+            color: var(--text-primary);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .quote-author {
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-accent);
+        }
+        
+        @media (max-width: 1024px) {
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .team-grid, .secondary-team-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Bonbay",
+      "description": "L'équipe et l'histoire de l'agence de communication Bonbay.",
+      "url": "https://www.bonbay.fr/agence/",
+      "telephone": "0557616920",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "6 rue de la Passerelle",
+        "addressLocality": "Bordeaux",
+        "postalCode": "33100",
+        "addressCountry": "FR"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor">
+        <span id="custom-cursor-label"></span>
+    </div>
+
+    <!-- Vertical Sidebar (Desktop Only) -->
+    <nav class="vertical-sidebar">
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Bonbay Logo" class="logo-img">
+            </a>
+        </div>
+        <div class="page-indicator">L'Agence</div>
+        <div class="scroll-progress-container">
+            <div class="scroll-progress-bar"></div>
+        </div>
+        <div class="menu-trigger" role="button" aria-label="Navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="sidebar-socials">
+            <li><a href="https://www.facebook.com/AgenceBonbay/" target="_blank" aria-label="Facebook">Fb</a></li>
+            <li><a href="https://www.instagram.com/bonbaybordeaux/" target="_blank" aria-label="Instagram">Ig</a></li>
+            <li><a href="https://www.linkedin.com/company/bonbay/" target="_blank" aria-label="LinkedIn">In</a></li>
+        </ul>
+    </nav>
+
+    <!-- Mobile Header (Mobile Only) -->
+    <header class="mobile-header">
+        <a href="index.html">
+            <img src="images/logo.png" alt="Bonbay Logo" class="logo-img">
+        </a>
+        <button class="mobile-menu-trigger" aria-label="Ouvrir le menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Fullscreen Menu Overlay -->
+    <div class="fullscreen-menu">
+        <div class="fullscreen-menu-left">
+            <div class="menu-meta">
+                Bonbay.<br><span class="italic text-accent">Révélons votre singularité.</span>
+            </div>
+            <div class="contact-info">
+                <p>6 rue de la Passerelle</p>
+                <p>33100 Bordeaux Bastide</p>
+                <p style="margin-top: 20px;">Contact commercial : <a href="tel:+33768314543">07 68 31 45 43</a></p>
+                <p>E-mail : <a href="mailto:contact@bonbay.fr">contact@bonbay.fr</a></p>
+            </div>
+        </div>
+        <div class="fullscreen-menu-right">
+            <ul class="menu-nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="agence.html">L'Agence</a></li>
+                <li><a href="services.html">Nos Expertises</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="contact.html">Contact & RDV</a></li>
+                <li><a href="contact.html#agency-booking-form" class="btn-rdv-menu">Prendre RDV</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        <main>
+            
+            <!-- AGENCY HERO -->
+            <section class="section reveal">
+                <div class="section-header">
+                    <span class="section-label">04 / Portrait</span>
+                    <h1 style="margin-bottom: 25px;">L'Agence</h1>
+                    <p style="max-width: 750px; font-size: 1.2rem; font-weight: 300;">
+                        Bonbay est une agence de communication bordelaise à taille humaine. Nous accompagnons nos partenaires avec un regard à la fois stratégique, créatif et hautement technique.
+                    </p>
+                </div>
+                
+                <div class="about-intro-grid reveal">
+                    <div>
+                        <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Cultivée, créative, passionnée, engagée.</h2>
+                        <p style="margin-bottom: 20px; line-height: 1.8;">
+                            Bonbay est née de l'association de plusieurs professionnels, spécialistes dans leur domaine. Notre force réside dans la façon dont nous avons assemblé ces talents et en tirons le meilleur, au profit de nos clients.
+                        </p>
+                        <p style="line-height: 1.8;">
+                            Notre engagement : aller au-delà des solutions génériques. Nous développons une communication sur-mesure afin de traduire l'authenticité de votre marque et de proposer des parcours utilisateur percutants et fluides.
+                        </p>
+                    </div>
+                    <div>
+                        <img src="images/Bonbay-Agence-Equipe-2025.jpg" alt="Équipe Bonbay dans leurs locaux" style="width:100%; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.08);" class="reveal stagger-1">
+                    </div>
+                </div>
+
+                <!-- Editorial Quote Block -->
+                <div class="quote-block reveal">
+                    <div class="quote-text">
+                        « Se réunir est un début, rester ensemble est un progrès, travailler ensemble est la réussite. »
+                    </div>
+                    <div class="quote-author">Henry Ford</div>
+                </div>
+            </section>
+
+            <!-- TEAM MEMBERS SECTION (Real Team, Real Images, Real Bio Details) -->
+            <section class="team-section section-dark reveal">
+                <div class="section-header">
+                    <span class="section-label">Les Humains</span>
+                    <h2>Notre Équipe</h2>
+                    <p style="max-width: 600px; color: rgba(250,248,245,0.7); margin-top: 15px;">
+                        Des regards experts complémentaires unis vers un même objectif : vous accompagner au long cours.
+                    </p>
+                </div>
+
+                <!-- Main Team Grid -->
+                <div class="team-grid">
+                    
+                    <!-- Member 1: Quentin -->
+                    <div class="team-member-card reveal stagger-1">
+                        <div class="team-member-img-box">
+                            <img src="images/Bonbay-Gestion-Projet-Quentin-1.jpg" alt="Quentin Le Grix de la Salle" class="team-member-img" loading="lazy">
+                        </div>
+                        <div class="team-member-info">
+                            <h3>Quentin Le Grix de la Salle</h3>
+                            <span class="role">Relation Clientèle &amp; Projets</span>
+                            <p style="color: rgba(26,26,28,0.75);">
+                                Point de contact principal de l'agence. Vidéaste dans l'âme et fin stratège digital. Il coordonne les projets avec pragmatisme (et dispose d'un titre honorifique en décapsulage de bouteilles).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Member 2: Aurélie -->
+                    <div class="team-member-card reveal stagger-2">
+                        <div class="team-member-img-box">
+                            <img src="images/Bonbay-Direction-Artistique-Aurelie-2.jpg" alt="Aurélie Meilhaud" class="team-member-img" loading="lazy">
+                        </div>
+                        <div class="team-member-info">
+                            <h3>Aurélie Meilhaud</h3>
+                            <span class="role">Directrice Artistique</span>
+                            <p style="color: rgba(26,26,28,0.75);">
+                                Reine des clip-vidéos et des concepts graphiques chics. Bouillonnante d'idées, rigoureuse et calée, elle façonne des identités visuelles remarquables de A à Z.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Member 3: Guillaume -->
+                    <div class="team-member-card reveal stagger-3">
+                        <div class="team-member-img-box">
+                            <img src="images/Bonbay-Developpement-Guillaume-1.jpg" alt="Guillaume Laparra" class="team-member-img" loading="lazy">
+                        </div>
+                        <div class="team-member-info">
+                            <h3>Guillaume Laparra</h3>
+                            <span class="role">Développeur Principal</span>
+                            <p style="color: rgba(26,26,28,0.75);">
+                                Garant technique de l'agence. Du code propre, optimisé pour le référencement et fluide sur tous supports. (Il est également officiellement en charge de la survie des plantes).
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Secondary Team Members (Didier and Anne) -->
+                <div class="secondary-team-grid">
+                    
+                    <!-- Member 4: Didier -->
+                    <div class="team-member-card reveal stagger-1" style="background-color:#1c1c1e; border-color: rgba(250,248,245,0.1);">
+                        <div class="team-member-img-box">
+                            <img src="images/Bonbay-Direction-Didier.jpg" alt="Didier Bayard" class="team-member-img" loading="lazy">
+                        </div>
+                        <div class="team-member-info">
+                            <h3 style="color:#fff;">Didier Bayard</h3>
+                            <span class="role">Dirigeant</span>
+                            <p style="color: rgba(250,248,245,0.7);">
+                                Insuffle la vision globale et le positionnement stratégique de l'agence.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Member 5: Anne -->
+                    <div class="team-member-card reveal stagger-2" style="background-color:#1c1c1e; border-color: rgba(250,248,245,0.1);">
+                        <div class="team-member-img-box">
+                            <img src="images/Bonbay-AssitanteAdmin.jpg" alt="Anne Fagot" class="team-member-img" loading="lazy">
+                        </div>
+                        <div class="team-member-info">
+                            <h3 style="color:#fff;">Anne Fagot</h3>
+                            <span class="role">Administration</span>
+                            <p style="color: rgba(250,248,245,0.7);">
+                                Assure la fluidité administrative et le bon suivi opérationnel de l'agence.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Bonbay Logo Blanc" class="footer-logo">
+                    <h2 class="footer-slogan">Ensemble, révélons votre <span class="italic text-accent">singularité.</span></h2>
+                    <div class="footer-contact-details">
+                        <p><strong>Siège social :</strong> 6 rue de la Passerelle, 33100 Bordeaux Bastide</p>
+                        <p><strong>Contact commercial :</strong> <a href="tel:+33768314543">07 68 31 45 43</a> &bull; <a href="mailto:referencement@bonbay.fr">referencement@bonbay.fr</a></p>
+                        <p><strong>Support technique :</strong> <a href="tel:+33607411107">06 07 41 11 07</a> &bull; <a href="mailto:developpement@bonbay.fr">developpement@bonbay.fr</a></p>
+                    </div>
+                </div>
+                <div class="footer-links-grid">
+                    <div>
+                        <h4 class="footer-list-title">Navigation</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="agence.html">L'Agence</a></li>
+                            <li><a href="services.html">Nos Expertises</a></li>
+                            <li><a href="projets.html">Tous nos Projets</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="footer-list-title">Prendre RDV</h4>
+                        <ul class="footer-links">
+                            <li><a href="contact.html">Prise de contact</a></li>
+                            <li><a href="contact.html#agency-booking-form">Formulaire en ligne</a></li>
+                            <li><a href="mailto:contact@bonbay.fr">contact@bonbay.fr</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bonbay. Tous droits réservés. Mentions légales &bull; CGV. <br>Site redesigné avec attention &hearts; par Tristan</p>
+                <ul class="footer-socials">
+                    <li><a href="https://www.facebook.com/AgenceBonbay/" target="_blank">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/bonbaybordeaux/" target="_blank">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/company/bonbay/" target="_blank">LinkedIn</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

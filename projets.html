@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Réalisations | Bonbay Agence de Communication à Bordeaux</title>
+    <meta name="description" content="Découvrez les réalisations de l'agence Bonbay en webdesign, développement web, graphisme, packaging, print, audiovisuel, interviews vidéo et référencement SEO.">
+    <meta name="keywords" content="projets communication, portfolio agence web Bordeaux, réalisations graphisme, identité visuelle, SEO, vidéo">
+    <link rel="canonical" href="https://www.bonbay.fr/projets/">
+    
+    <!-- Open Graph -->
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nos Réalisations | Bonbay Agence de Communication à Bordeaux">
+    <meta property="og:description" content="Découvrez nos travaux sur-mesure en web, print, design, graphisme et audiovisuel.">
+    <meta property="og:url" content="https://www.bonbay.fr/projets/">
+    <meta property="og:site_name" content="Bonbay Agence de Communication">
+    <meta property="og:image" content="images/Bonbay-Agence-Equipe.jpg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Special styles for project filters */
+        .filter-container {
+            display: flex;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 60px;
+        }
+        
+        .filter-btn {
+            background-color: transparent;
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 12px 25px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            transition: var(--transition-fast);
+        }
+        
+        .filter-btn:hover, .filter-btn.active {
+            background-color: var(--color-accent);
+            border-color: var(--color-accent);
+            color: var(--text-secondary);
+            box-shadow: 0 10px 20px rgba(210, 45, 27, 0.15);
+        }
+        
+        body.dark-theme .filter-btn {
+            border-color: var(--border-color-dark);
+            color: var(--text-secondary);
+        }
+        
+        body.dark-theme .filter-btn:hover, body.dark-theme .filter-btn.active {
+            background-color: var(--color-accent);
+            border-color: var(--color-accent);
+            color: var(--text-secondary);
+        }
+    </style>
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Bonbay",
+      "description": "Les réalisations de l'agence de communication Bonbay.",
+      "url": "https://www.bonbay.fr/projets/",
+      "telephone": "0557616920",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "6 rue de la Passerelle",
+        "addressLocality": "Bordeaux",
+        "postalCode": "33100",
+        "addressCountry": "FR"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor">
+        <span id="custom-cursor-label"></span>
+    </div>
+
+    <!-- Vertical Sidebar (Desktop Only) -->
+    <nav class="vertical-sidebar">
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Bonbay Logo" class="logo-img">
+            </a>
+        </div>
+        <div class="page-indicator">Projets</div>
+        <div class="scroll-progress-container">
+            <div class="scroll-progress-bar"></div>
+        </div>
+        <div class="menu-trigger" role="button" aria-label="Navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="sidebar-socials">
+            <li><a href="https://www.facebook.com/AgenceBonbay/" target="_blank" aria-label="Facebook">Fb</a></li>
+            <li><a href="https://www.instagram.com/bonbaybordeaux/" target="_blank" aria-label="Instagram">Ig</a></li>
+            <li><a href="https://www.linkedin.com/company/bonbay/" target="_blank" aria-label="LinkedIn">In</a></li>
+        </ul>
+    </nav>
+
+    <!-- Mobile Header (Mobile Only) -->
+    <header class="mobile-header">
+        <a href="index.html">
+            <img src="images/logo.png" alt="Bonbay Logo" class="logo-img">
+        </a>
+        <button class="mobile-menu-trigger" aria-label="Ouvrir le menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Fullscreen Menu Overlay -->
+    <div class="fullscreen-menu">
+        <div class="fullscreen-menu-left">
+            <div class="menu-meta">
+                Bonbay.<br><span class="italic text-accent">Révélons votre singularité.</span>
+            </div>
+            <div class="contact-info">
+                <p>6 rue de la Passerelle</p>
+                <p>33100 Bordeaux Bastide</p>
+                <p style="margin-top: 20px;">Contact commercial : <a href="tel:+33768314543">07 68 31 45 43</a></p>
+                <p>E-mail : <a href="mailto:contact@bonbay.fr">contact@bonbay.fr</a></p>
+            </div>
+        </div>
+        <div class="fullscreen-menu-right">
+            <ul class="menu-nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="agence.html">L'Agence</a></li>
+                <li><a href="services.html">Nos Expertises</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="contact.html">Contact & RDV</a></li>
+                <li><a href="contact.html#agency-booking-form" class="btn-rdv-menu">Prendre RDV</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        <main>
+            
+            <!-- PROJECTS HERO -->
+            <section class="section reveal">
+                <div class="section-header">
+                    <span class="section-label">Sélection</span>
+                    <h1 style="margin-bottom: 25px;">Nos Réalisations</h1>
+                    <p style="max-width: 750px; font-size: 1.2rem; font-weight: 300;">
+                        Découvrez les différents projets en web design, développement sur-mesure, branding, print, vidéo et SEO conçus spécifiquement pour accompagner la réussite de nos clients.
+                    </p>
+                </div>
+                
+                <!-- Category Filter (Interactive) -->
+                <div class="filter-container reveal stagger-1">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="web">Web &amp; E-commerce</button>
+                    <button class="filter-btn" data-filter="branding">Branding &amp; Print</button>
+                    <button class="filter-btn" data-filter="audiovisuel">Audiovisuel</button>
+                    <button class="filter-btn" data-filter="seo">SEO &amp; Stratégie</button>
+                </div>
+
+                <!-- Masonry grid of ALL projects -->
+                <div class="projects-masonry">
+                    
+                    <!-- 1. PPLW (Span 7) -->
+                    <div class="project-card-wrapper col-span-7 reveal stagger-1" data-category="web">
+                        <a href="projet-pplw.html" class="project-card">
+                            <div class="project-img-box">
+                                <img src="images/Bonbay-reference-PPLW-2026-Home.jpg" alt="Plateforme de Première Ligne Wallonne" class="project-img" loading="lazy">
+                                <div class="project-overlay">
+                                    <span class="p-category">Web . UX/UI . SEO</span>
+                                    <h3>Plateforme de Première Ligne Wallonne</h3>
+                                    <span class="p-tag">Refonte UX/UI globale, développement responsive sur-mesure et SEO.</span>
+                                </div>
+                            </div>
+                            <div class="project-info-fallback">
+                                <span class="category">Web . UX/UI . SEO</span>
+                                <h3>Plateforme de Première Ligne Wallonne</h3>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 2. CFPS (Span 5) -->
+                    <div class="project-card-wrapper col-span-5 reveal stagger-2" data-category="web">
+                        <a href="projet-cfps.html" class="project-card">
+                            <div class="project-img-box">
+                                <img src="images/Bonbay-reference-CFPS-2026-Homepage.jpg" alt="CFPS" class="project-img" loading="lazy">
+                                <div class="project-overlay">
+                                    <span class="p-category">Web . Design . SEO</span>
+                                    <h3>CFPS Clermont-Ferrand</h3>
+                                    <span class="p-tag">Refonte UX/UI et intégration technique SEO pour le Centre de formation.</span>
+                                </div>
+                            </div>
+                            <div class="project-info-fallback">
+                                <span class="category">Web . Design . SEO</span>
+                                <h3>CFPS Clermont-Ferrand</h3>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 3. SECB (Span 5) -->
+                    <div class="project-card-wrapper col-span-5 reveal stagger-1" data-category="seo">
+                        <a href="projet-secb.html" class="project-card">
+                            <div class="project-img-box">
+                                <img src="images/Bonbay-reference-SECB-Home.jpg" alt="SECB Couverture" class="project-img" loading="lazy">
+                                <div class="project-overlay">
+                                    <span class="p-category">SEO . UX/UI . Stratégie</span>
+                                    <h3>SECB Couverture</h3>
+                                    <span class="p-tag">Accompagnement digital global, développement de site vitrine et SEO local.</span>
+                                </div>
+                            </div>
+                            <div class="project-info-fallback">
+                                <span class="category">SEO . UX/UI . Stratégie</span>
+                                <h3>SECB Couverture</h3>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 4. Edgard TP (Span 7) -->
+                    <div class="project-card-wrapper col-span-7 reveal stagger-2" data-category="web">
+                        <a href="projet-edgard-tp.html" class="project-card">
+                            <div class="project-img-box">
+                                <img src="images/Bonbay-reference-Edgard-vignette-1.jpg" alt="Edgard TP" class="project-img" loading="lazy">
+                                <div class="project-overlay">
+                                    <span class="p-category">Web . Branding . SEO</span>
+                                    <h3>Edgard TP</h3>
+                                    <span class="p-tag">Refonte du site internet et reprise du logo historique pour les pros et particuliers.</span>
+                                </div>
+                            </div>
+                            <div class="project-info-fallback">
+                                <span class="category">Web . Branding . SEO</span>
+                                <h3>Edgard TP</h3>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 5. Chocolaterie Lalère (Span 4) -->
+                    <div class="project-card-wrapper col-span-4 reveal stagger-1" data-category="branding">
+                        <a href="javascript:void(0)" class="project-card">
+                            <div class="project-img-box">
+                                <img src="images/Bonbay-reference-Lalere-Depliant-Vignette.jpg" alt="Chocolaterie Lalère" class="project-img" loading="lazy">
+                                <div class="project-overlay">
+                                    <span class="p-category">Branding . Print . Packaging</span>
+                                    <h3>Chocolaterie Lalère</h3>
+                                    <span class="p-tag">Création d'identités visuelles déclinées, dépliants marketing et packaging chocolats.</span>
+                                </div>
+                            </div>
+                            <div class="project-info-fallback">
+                                <span class="category">Branding . Print . Packaging</span>
+                                <h3>Chocolaterie Lalère</h3>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 6. So9 Habitat Video (Span 4) -->
+                    <div class="project-card-wrapper col-span-4 reveal stagger-2" data-category="audiovisuel">
+                        <a href="javascript:void(0)" class="project-card">
+                            <div class="project-img-box">
+                                <img src="images/Bonbay-reference-So9Habitat-Motion-Vignette.jpg" alt="So9 Habitat Motion design" class="project-img" loading="lazy">
+                                <div class="project-overlay">
+                                    <span class="p-category">Audiovisuel . Motion Design</span>
+                                    <h3>So9 Habitat</h3>
+                                    <span class="p-tag">Vidéo explicative en motion design pour simplifier l'offre commerciale.</span>
+                                </div>
+                            </div>
+                            <div class="project-info-fallback">
+                                <span class="category">Audiovisuel . Motion Design</span>
+                                <h3>So9 Habitat</h3>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 7. Monvert Liqueur (Span 4) -->
+                    <div class="project-card-wrapper col-span-4 reveal stagger-3" data-category="branding">
+                        <a href="javascript:void(0)" class="project-card">
+                            <div class="project-img-box">
+                                <img src="images/Bonbay-reference-Monvert-Vignette.jpg" alt="Liqueur Monvert" class="project-img" loading="lazy">
+                                <div class="project-overlay">
+                                    <span class="p-category">Branding . Packaging</span>
+                                    <h3>Liqueur Monvert</h3>
+                                    <span class="p-tag">Création du logo et de l'étiquette de bouteille pour la liqueur artisanale.</span>
+                                </div>
+                            </div>
+                            <div class="project-info-fallback">
+                                <span class="category">Branding . Packaging</span>
+                                <h3>Liqueur Monvert</h3>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 8. Ciolek Témoignages (Span 6) -->
+                    <div class="project-card-wrapper col-span-6 reveal stagger-1" data-category="audiovisuel">
+                        <a href="javascript:void(0)" class="project-card">
+                            <div class="project-img-box">
+                                <img src="images/Bonbay-reference-Ciolek-Video-Vignette.jpg" alt="Vidéo Ciolek" class="project-img" loading="lazy">
+                                <div class="project-overlay">
+                                    <span class="p-category">Audiovisuel . Vidéo</span>
+                                    <h3>Ciolek en Vidéo</h3>
+                                    <span class="p-tag">Réalisation d'interviews de collaborateurs et captation de témoignages métiers.</span>
+                                </div>
+                            </div>
+                            <div class="project-info-fallback">
+                                <span class="category">Audiovisuel . Vidéo</span>
+                                <h3>Ciolek en Vidéo</h3>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- 9. Catalogue Les Doigts Verts (Span 6) -->
+                    <div class="project-card-wrapper col-span-6 reveal stagger-2" data-category="branding">
+                        <a href="javascript:void(0)" class="project-card">
+                            <div class="project-img-box">
+                                <img src="images/Bonbay-reference-LesDoigtsVerts-Vignette.jpg" alt="Catalogue Les Doigts Verts" class="project-img" loading="lazy">
+                                <div class="project-overlay">
+                                    <span class="p-category">Branding . Print . Catalogue</span>
+                                    <h3>Les Doigts Verts</h3>
+                                    <span class="p-tag">Design graphique, grille éditoriale et mise en page du catalogue semences annuel.</span>
+                                </div>
+                            </div>
+                            <div class="project-info-fallback">
+                                <span class="category">Branding . Print . Catalogue</span>
+                                <h3>Les Doigts Verts</h3>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Bonbay Logo Blanc" class="footer-logo">
+                    <h2 class="footer-slogan">Ensemble, révélons votre <span class="italic text-accent">singularité.</span></h2>
+                    <div class="footer-contact-details">
+                        <p><strong>Siège social :</strong> 6 rue de la Passerelle, 33100 Bordeaux Bastide</p>
+                        <p><strong>Contact commercial :</strong> <a href="tel:+33768314543">07 68 31 45 43</a> &bull; <a href="mailto:referencement@bonbay.fr">referencement@bonbay.fr</a></p>
+                        <p><strong>Support technique :</strong> <a href="tel:+33607411107">06 07 41 11 07</a> &bull; <a href="mailto:developpement@bonbay.fr">developpement@bonbay.fr</a></p>
+                    </div>
+                </div>
+                <div class="footer-links-grid">
+                    <div>
+                        <h4 class="footer-list-title">Navigation</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="agence.html">L'Agence</a></li>
+                            <li><a href="services.html">Nos Expertises</a></li>
+                            <li><a href="projets.html">Tous nos Projets</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="footer-list-title">Prendre RDV</h4>
+                        <ul class="footer-links">
+                            <li><a href="contact.html">Prise de contact</a></li>
+                            <li><a href="contact.html#agency-booking-form">Formulaire en ligne</a></li>
+                            <li><a href="mailto:contact@bonbay.fr">contact@bonbay.fr</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bonbay. Tous droits réservés. Mentions légales &bull; CGV. <br>Site redesigné avec attention &hearts; par Tristan</p>
+                <ul class="footer-socials">
+                    <li><a href="https://www.facebook.com/AgenceBonbay/" target="_blank">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/bonbaybordeaux/" target="_blank">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/company/bonbay/" target="_blank">LinkedIn</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
